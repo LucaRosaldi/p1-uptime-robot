@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 1221,
-    "timeDay": 1770,
+    "timeDay": 1739,
     "timeWeek": 2494,
     "timeMonth": 1550,
     "timeYear": 1165,
@@ -29,12 +29,12 @@
     "slug": "casta",
     "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "86.87%",
-    "uptimeMonth": "96.98%",
-    "uptimeYear": "96.02%",
+    "uptimeDay": "92.29%",
+    "uptimeWeek": "85.77%",
+    "uptimeMonth": "96.72%",
+    "uptimeYear": "96.00%",
     "time": 1092,
-    "timeDay": 1194,
+    "timeDay": 0,
     "timeWeek": 1079,
     "timeMonth": 991,
     "timeYear": 1099,
@@ -90,7 +90,7 @@
       "2026-12-04": 525,
       "2026-12-08": 219,
       "2026-12-07": 580,
-      "2026-12-09": 0
+      "2026-12-09": 111
     }
   }
 ]
