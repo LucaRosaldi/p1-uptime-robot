@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 1241,
-    "timeDay": 1257,
-    "timeWeek": 1718,
-    "timeMonth": 1895,
-    "timeYear": 1185,
+    "time": 1242,
+    "timeDay": 1374,
+    "timeWeek": 1664,
+    "timeMonth": 1882,
+    "timeYear": 1186,
     "dailyMinutesDown": {
       "2026-01-25": 20,
       "2026-03-06": 35,
@@ -27,19 +27,19 @@
     "url": "https://casta.com",
     "icon": "https://icons.duckduckgo.com/ip3/casta.com.ico",
     "slug": "casta",
-    "status": "up",
+    "status": "down",
     "uptime": "99.16%",
-    "uptimeDay": "59.88%",
+    "uptimeDay": "59.87%",
     "uptimeWeek": "81.55%",
     "uptimeMonth": "88.21%",
-    "uptimeYear": "95.56%",
+    "uptimeYear": "95.57%",
     "time": 1092,
     "timeDay": 1231,
-    "timeWeek": 984,
+    "timeWeek": 998,
     "timeMonth": 1023,
     "timeYear": 1094,
     "dailyMinutesDown": {
-      "2026-08-24": 310,
+      "2026-08-24": 256,
       "2026-08-25": 693,
       "2026-08-26": 618,
       "2026-08-27": 643,
@@ -97,7 +97,8 @@
       "2026-12-20": 599,
       "2026-12-21": 116,
       "2026-12-23": 107,
-      "2026-12-24": 577
+      "2026-12-24": 577,
+      "2026-12-25": 0
     }
   }
 ]
